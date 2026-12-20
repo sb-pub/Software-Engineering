@@ -2,7 +2,7 @@
 
 Official companion repository for the **Software Engineering Interviews (31-Day Course)** YouTube playlist. This repo contains every episode's comprehensive Microsoft Word (`.docx`) study guide alongside clean, verified, extensively commented **Python 3** reference implementations and runnable test suites.
 
-- **YouTube Playlist:** [Insert Playlist Link]
+- **YouTube Playlist:** [[Playlist Link](https://www.youtube.com/playlist?list=PLJD4yf3A5rjI])]
 
 ## What's Inside Each Episode
 
